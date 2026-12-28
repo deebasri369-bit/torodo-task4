@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "generated_at": "2027-01-15T07:41:00+05:30",
+  "jetty": {
+    "code": "CHC",
+    "name_en": "Chandrachar",
+    "name_hi": "चंद्रचर"
+  },
+  "departures": [
+    {
+      "trip_id": "R2-BHG-0740-WKD",
+      "route": "R2",
+      "route_name_en": "Island Line",
+      "route_name_hi": "टापू लाइन",
+      "to_en": "Sarson Char",
+      "to_hi": "सरसों चर",
+      "scheduled": "2027-01-15T08:24:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R2-SSC-0750-WKD",
+      "route": "R2",
+      "route_name_en": "Island Line",
+      "route_name_hi": "टापू लाइन",
+      "to_en": "Bhuvanghat Main Jetty",
+      "to_hi": "भुवनघाट मुख्य घाट",
+      "scheduled": "2027-01-15T08:08:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R4-NYB-0715-NMK",
+      "route": "R4",
+      "route_name_en": "Market Boat",
+      "route_name_hi": "हाट नाव",
+      "to_en": "Kaithi Ghat",
+      "to_hi": "कैथी घाट",
+      "scheduled": "2027-01-15T07:41:00+05:30",
+      "delay_min": 2,
+      "status": "boarding"
+    },
+    {
+      "trip_id": "R2-SSC-0650-WKD",
+      "route": "R2",
+      "route_name_en": "Island Line",
+      "route_name_hi": "टापू लाइन",
+      "to_en": "Bhuvanghat Main Jetty",
+      "to_hi": "भुवनघाट मुख्य घाट",
+      "scheduled": "2027-01-15T07:08:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R2-SSC-0850-WKD",
+      "route": "R2",
+      "route_name_en": "Island Line",
+      "route_name_hi": "टापू लाइन",
+      "to_en": "Bhuvanghat Main Jetty",
+      "to_hi": "भुवनघाट मुख्य घाट",
+      "scheduled": "2027-01-15T09:08:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R4-KTG-0845-NMK",
+      "route": "R4",
+      "route_name_en": "Market Boat",
+      "route_name_hi": "हाट नाव",
+      "to_en": "Nayabazar Ghat",
+      "to_hi": "नयाबाज़ार घाट",
+      "scheduled": "2027-01-15T09:19:00+05:30",
+      "delay_min": 5,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R2-BHG-0840-WKD",
+      "route": "R2",
+      "route_name_en": "Island Line",
+      "route_name_hi": "टापू लाइन",
+      "to_en": "Sarson Char",
+      "to_hi": "सरसों चर",
+      "scheduled": "2027-01-15T09:24:00+05:30",
+      "delay_min": 25,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R2-BHG-0940-WKD",
+      "route": "R2",
+      "route_name_en": "Island Line",
+      "route_name_hi": "टापू लाइन",
+      "to_en": "Sarson Char",
+      "to_hi": "सरसों चर",
+      "scheduled": "2027-01-15T10:24:00+05:30",
+      "delay_min": 0,
+      "status": "cancelled"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "AL-201",
+      "severity": "warning",
+      "text_en": "Fog on the river: morning boats may leave up to 15 minutes late.",
+      "text_hi": "नदी पर कोहरा: सुबह की नावें 15 मिनट तक देरी से चल सकती हैं।"
+    }
+  ]
+}

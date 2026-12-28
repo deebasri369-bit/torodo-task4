@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "generated_at": "2027-01-15T07:05:00+05:30",
+  "jetty": {
+    "code": "MJT",
+    "name_en": "Majhi Tapu",
+    "name_hi": "माझी टापू"
+  },
+  "departures": [
+    {
+      "trip_id": "R2-BHG-0740-WKD",
+      "route": "R2",
+      "route_name_en": "Island Line",
+      "route_name_hi": "टापू लाइन",
+      "to_en": "Sarson Char",
+      "to_hi": "सरसों चर",
+      "scheduled": "2027-01-15T08:03:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R2-SSC-0650-WKD",
+      "route": "R2",
+      "route_name_en": "Island Line",
+      "route_name_hi": "टापू लाइन",
+      "to_en": "Bhuvanghat Main Jetty",
+      "to_hi": "भुवनघाट मुख्य घाट",
+      "scheduled": "2027-01-15T07:29:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R2-SSC-0750-WKD",
+      "route": "R2",
+      "route_name_en": "Island Line",
+      "route_name_hi": "टापू लाइन",
+      "to_en": "Bhuvanghat Main Jetty",
+      "to_hi": "भुवनघाट मुख्य घाट",
+      "scheduled": "2027-01-15T08:29:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R2-BHG-0840-WKD",
+      "route": "R2",
+      "route_name_en": "Island Line",
+      "route_name_hi": "टापू लाइन",
+      "to_en": "Sarson Char",
+      "to_hi": "सरसों चर",
+      "scheduled": "2027-01-15T09:03:00+05:30",
+      "delay_min": 25,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R2-SSC-0850-WKD",
+      "route": "R2",
+      "route_name_en": "Island Line",
+      "route_name_hi": "टापू लाइन",
+      "to_en": "Bhuvanghat Main Jetty",
+      "to_hi": "भुवनघाट मुख्य घाट",
+      "scheduled": "2027-01-15T09:29:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    }
+  ],
+  "alerts": []
+}

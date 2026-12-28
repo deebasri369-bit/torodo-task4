@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "generated_at": "2027-01-15T07:41:00+05:30",
+  "jetty": { "code": "PPT", "name_en": "Pipaltola", "name_hi": "पीपलटोला" },
+  "departures": [
+    { "trip_id": "R1-PPT-0750-WKD", "route": "R1", "route_name_en": "Town Crossing", "route_name_hi": "नगर पारघाट",
+      "to_en": "Bhuvanghat Main Jetty", "to_hi": "भुवनघाट मुख्य घाट", "pier": "A",
+      "scheduled": "2027-01-15T07:50:00+05:30", "delay_min": 0, "status": "scheduled" },
+    { "trip_id": "R3-PPT-0815-DLY", "route": "R3", "route_name_en": "Upriver Lin

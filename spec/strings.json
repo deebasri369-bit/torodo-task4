@@ -1,0 +1,40 @@
+{
+  "en": {
+    "title": "Next boats",
+    "region": "Next boats from {jetty}",
+    "now": "Now",
+    "to": "to {place}",
+    "pier": "Pier {pier}",
+    "on_time": "On time",
+    "delayed": "Delayed {n} min",
+    "boarding": "Boarding",
+    "cancelled": "Cancelled",
+    "due": "Due",
+    "in_min": "in {n} min",
+    "warning": "Warning",
+    "loading": "Loading departures...",
+    "stale": "Times may be out of date. Last updated {time}.",
+    "empty": "No more boats today.",
+    "first_tomorrow": "First boat tomorrow: {time}",
+    "error": "Departures are not available right now. Please check the notice board at the jetty."
+  },
+  "hi": {
+    "title": "अगली नावें",
+    "region": "{jetty} से अगली नावें",
+    "now": "अभी",
+    "to": "{place} के लिए",
+    "pier": "पियर {pier}",
+    "on_time": "समय पर",
+    "delayed": "{n} मिनट देरी से",
+    "boarding": "बोर्डिंग जारी",
+    "cancelled": "रद्द",
+    "due": "अभी रवाना",
+    "in_min": "{n} मिनट में",
+    "warning": "चेतावनी",
+    "loading": "जानकारी आ रही है...",
+    "stale": "समय पुराना हो सकता है। आख़िरी अपडेट {time} बजे।",
+    "empty": "आज और कोई नाव नहीं है।",
+    "first_tomorrow": "कल की पहली नाव: {time}",
+    "error": "अभी नावों की जानकारी उपलब्ध नहीं है। कृपया घाट पर सूचना-पट देखें।"
+  }
+}

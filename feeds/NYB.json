@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "generated_at": "2027-01-15T07:40:00+05:30",
+  "jetty": {
+    "code": "NYB",
+    "name_en": "Nayabazar Ghat",
+    "name_hi": "नयाबाज़ार घाट"
+  },
+  "departures": [
+    {
+      "trip_id": "R4-NYB-1215-NMK",
+      "route": "R4",
+      "route_name_en": "Market Boat",
+      "route_name_hi": "हाट नाव",
+      "to_en": "Kaithi Ghat",
+      "to_hi": "कैथी घाट",
+      "scheduled": "2027-01-15T12:15:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R4-NYB-0715-NMK",
+      "route": "R4",
+      "route_name_en": "Market Boat",
+      "route_name_hi": "हाट नाव",
+      "to_en": "Kaithi Ghat",
+      "to_hi": "कैथी घाट",
+      "scheduled": "2027-01-15T07:15:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    },
+    {
+      "trip_id": "R4-NYB-1615-NMK",
+      "route": "R4",
+      "route_name_en": "Market Boat",
+      "route_name_hi": "हाट नाव",
+      "to_en": "Kaithi Ghat",
+      "to_hi": "कैथी घाट",
+      "scheduled": "2027-01-15T16:15:00+05:30",
+      "delay_min": 0,
+      "status": "scheduled"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "AL-203",
+      "severity": "info",
+      "text_en": "Friday: only three Market Boats today.",
+      "text_hi": "शुक्रवार: आज केवल तीन हाट नावें चलेंगी।"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>नयाबाज़ार हाट समिति (काल्पनिक) | नावों का समय</title>
+  <!-- Partner page 3 of 3 (in Hindi). Do not change this page's CSS: it is the partner's.
+       Only add the widget: (1) one script tag below, (2) two elements in the grid, in Hindi. -->
+  <script src="../nadipaar-departures.js" defer></script>
+  <style>
+    body {
+      margin: 0; background: #f3fbf5; color: #123;
+      font-family: "Comic Sans MS", "Noto Sans Devanagari", cursive; font-size: 20px; line-height: 3;
+    }
+    h1 { background: #0b5d3b; color: #fff; margin: 0; padding: 0 24px; }
+    main { padding: 0 24px 24px; }
+    .boards {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px;
+      /* The committee's own theme for the widget */
+      --nadipaar-accent: #0b5d3b;
+      --nadipaar-radius: 0;
+    }
+    p { max-width: 40em; }
+  </style>
+</head>
+<body>
+  <h1>नयाबाज़ार हाट समिति (काल्पनिक)</h1>
+  <main>
+    <p>हाट सोमवार, बुधवार और शनिवार को लगता है। हाट नाव नयाबाज़ार घाट से चंद्रचर होकर कैथी घाट जाती है।</p>
+    <div class="boards">
+      <nadipaar-departures src="../feeds/NYB.json" lang="hi" now="2027-01-15T07:42:00+05:30"></nadipaar-departures>
+      <nadipaar-departures src="../feeds/CHC.json" lang="hi" now="2027-01-15T07:42:00+05:30"></nadipaar-departures>
+    </div>
+    <p>यह समिति और नाव सेवा काल्पनिक हैं। सारा डेटा Torodo के लिए बनाया गया है।</p>
+  </main>
+</body>
+</html>
